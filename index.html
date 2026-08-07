@@ -3,409 +3,114 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guide Complet — Moteur M266 (Mercedes A-Class W169)</title>
+  <meta name="description" content="Réviso — le site de révision qui explique tout comme à un enfant de 6 ans. Prof IA, leçons simples, fiches de révision automatiques.">
+  <title>Réviso · Tout expliqué comme si tu avais 6 ans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="hero">
     <div class="hero-bg"></div>
-    <div class="hero-content">
-      <p class="badge">MERCEDES-BENZ · CLASSE A W169 · 2004-2012</p>
-      <h1>Moteur <span>M266</span></h1>
-      <p class="subtitle">Monographie complète : architecture, fiches techniques, démontage et remontage pas à pas.</p>
-      <div class="hero-img">
-        <img src="images/m266-cng-engine.jpg" alt="Photo réelle d'un moteur M266 (CNG) d'une Classe A" onclick="this.requestFullscreen?.()">
-        <p class="photo-credit">Photo réelle — moteur essence/CNG M266, Classe A · CC BY-SA 3.0 Wikimedia Commons</p>
-      </div>
+    <div class="hero-content reveal visible">
+      <p class="badge">🎒 RÉVISION · APPRENDS EN T'AMUSANT</p>
+      <h1>Réviso<span>.</span></h1>
+      <p class="subtitle">Le site de révision qui t'explique tout — vraiment tout — comme un grand frère qui parle à un enfant de 6 ans. Pythagore, fractions, photosynthèse… ton prof IA répond à tout, et tes cours deviennent des fiches de révision toutes prêtes.</p>
+      <div class="mascot">🦉</div>
       <nav class="pill-nav">
-        <a href="#presentation">Présentation</a>
-        <a href="#fiche">Fiche technique</a>
-        <a href="#architecture">Architecture</a>
-        <a href="#securite">Sécurité</a>
-        <a href="#outils">Outils</a>
-        <a href="#demontage">Démontage</a>
-        <a href="#remontage">Remontage</a>
-        <a href="#couples">Couples</a>
-        <a href="#wis">Documents WIS</a>
-        <a href="#sources">Crédits</a>
+        <a href="#assistant">💬 L'IA</a>
+        <a href="#lecons">📚 Leçons</a>
+        <a href="#creation">✨ Ma fiche</a>
+        <a href="#fiches">🗂️ Mes fiches</a>
       </nav>
     </div>
   </header>
 
   <main>
 
-    <!-- ==================== PRÉSENTATION ==================== -->
-    <section id="presentation" class="card reveal">
+    <!-- ==================== ASSISTANT IA ==================== -->
+    <section id="assistant" class="card reveal">
       <div class="card-head">
-        <span class="step-icon">🏭</span>
+        <span class="step-icon">🦉</span>
         <div>
-          <h2>Présentation du M266</h2>
-          <p class="model-line">Un 4 cylindres pensé pour le plancher « sandwich » de la Classe A</p>
+          <h2>Le Professeur Hibou, ton prof IA</h2>
+          <p class="model-line">Il te pose des questions, trouve ton sujet et t'explique tout très simplement. Clique sur ses bulles, ou écris ta réponse !</p>
         </div>
       </div>
-      <p>Le <strong>M266</strong> est un moteur essence <strong>4 cylindres en ligne</strong> produit par Mercedes-Benz à Stuttgart-Untertürkheim de <strong>2004 à 2012</strong>. Il équipe exclusivement la <strong>Classe A W169</strong> et la <strong>Classe B W245</strong> (d'où son surnom « moteur de Classe »).</p>
-      <p>Il succède au <strong>M166</strong> de l'ancienne Classe A W168 et sera remplacé par le <strong>M270</strong>. Sa particularité absolue : pour s'enfoncer sous le plancher « sandwich » et protéger les passagers en cas de choc frontal, il est installé <strong>incliné de 59 à 60° vers l'avant</strong> dans un berceau transversal.</p>
-      <div class="spec-highlight">
-        <p>⚒️ <strong>Contexte historique :</strong> pour garantir la sûreté d'une Classe E dans un format compact, le groupe motopropulseur doit s'échapper <em>sous</em> le plancher en cas de collision. Cette architecture imposait un moteur court, étroit et capable de fonctionner fortement incliné — d'où un arbre à cames unique et 2 soupapes par cylindre, un choix rare dans cette époque de 16 soupapes.</p>
-      </div>
+      <div class="chatbox" id="chatBox" aria-live="polite"></div>
+      <div class="chips" id="chatChips" hidden></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Dis-moi ton sujet… (ex : Pythagore, les fractions)" autocomplete="off">
+        <button type="submit" class="send-btn" aria-label="Envoyer">➤</button>
+      </form>
     </section>
 
-    <!-- ==================== FICHE TECHNIQUE ==================== -->
-    <section id="fiche" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">📋</span>
-        <div>
-          <h2>Fiche technique</h2>
-          <p class="model-line">Les quatre versions de la gamme, du 1,5 au 2,0 turbo</p>
-        </div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th></th><th>M266.920</th><th>M266.940</th><th>M266.960</th><th>M266.980</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Modèle</td><td>A150 / B160</td><td>A170 / A180</td><td>A200</td><td>A200 Turbo</td></tr>
-            <tr><td>Cylindrée</td><td>1498 cc</td><td>1699 cc</td><td>2034 cc</td><td>2034 cc</td></tr>
-            <tr><td>Alésage × course</td><td>83 × 69,2 mm</td><td>83 × 78,5 mm</td><td>83 × 94 mm</td><td>83 × 94 mm</td></tr>
-            <tr><td>Suralimentation</td><td>Atmo</td><td>Atmo</td><td>Atmo</td><td>Turbo K03</td></tr>
-            <tr><td>Puissance</td><td>70 kW (95 ch) @ 5200</td><td>85 kW (116 ch) @ 5500</td><td>100 kW (136 ch) @ 5750</td><td>142 kW (193 ch) @ 5000</td></tr>
-            <tr><td>Couple</td><td>140 N·m @ 3500</td><td>155 N·m @ 3500</td><td>185 N·m @ 3500</td><td>280 N·m @ 1800-4850</td></tr>
-            <tr><td>Taux de compression</td><td>11 : 1</td><td>11 : 1</td><td>11 : 1</td><td>9,0 : 1 (turbo)</td></tr>
-            <tr><td>Distribution</td><td colspan="4">Chaîne de distribution (SOHC — 8 soupapes)</td></tr>
-            <tr><td>Ordre d'allumage</td><td colspan="4">1-3-4-2</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="engine-specs">
-        <div class="spec"><span>Structure</span><b>Bloc alu + chemises fonte, culasse alu</b></div>
-        <div class="spec"><span>Angle de pose</span><b>59-60° incliné vers l'avant (sandwich)</b></div>
-        <div class="spec"><span>Huile</span><b>5W-30 / 5W-40 · spec 229.5 ≈ 4,5-5 L</b></div>
-        <div class="spec"><span>Refroidissement</span><b>7,0 L de liquide</b></div>
-        <div class="spec"><span>Poids</span><b>≈ 90 kg</b></div>
-        <div class="spec"><span>Normes</span><b>Euro 4 / Euro 5</b></div>
-      </div>
-      <div class="note"><span class="emoji">🛢️</span> Essence <strong>Super sans plomb (RON 95+)</strong>. Durée de vie typique de la famille M266 : <strong>≈ 300 000 km</strong> avec un entretien honnête.</div>
-    </section>
-
-    <!-- ==================== ARCHITECTURE ==================== -->
-    <section id="architecture" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">⚙️</span>
-        <div>
-          <h2>Architecture du moteur</h2>
-          <p class="model-line">Ce qui rend le M266 unique — et ce qu'il faut savoir avant de lever une clé</p>
-        </div>
-      </div>
-      <div class="grid-list">
-        <div class="item"><b>Bloc</b><p>Moulé en aluminium, avec chemises en fonte grise rapportées. Design « media » fermé pour la rigidité. Tourne à 5 paliers.</p></div>
-        <div class="item"><b>Culasse</b><p>Aluminium, arbre à cames en tête (SOHC). Soupapes actionnées par culbuteurs à rouleaux avec poussoirs hydrauliques (plus de jeux à régler).</p></div>
-        <div class="item"><b>Distribution</b><p>Chaîne, pas de courroie ! Tendeur hydraulique. À surveiller : claquement à froid = chaîne détendue.</p></div>
-        <div class="item"><b>Pistons / bielles</b><p>Pistons alu (2 segments de compression + 1 racleur), bielles forgées en acier, vilebrequin forgé 5 paliers.</p></div>
-        <div class="item"><b>Pose 59°</b><p>Le moteur est installé très incliné. Beaucoup de composants (alternateur, compresseur de clim, démarreur) se retrouvent <strong>tout en bas</strong>.</p></div>
-        <div class="item"><b>Serviabilité</b><p>Le filtre à huile est proche de la tablier, le démarreur est quasiment impossible à remplacer sans déposer le groupe — c'est du vécu, planifie !</p></div>
-      </div>
-      <div class="photo-grid">
-        <figure>
-          <img src="images/w168-a210-enginebay.jpg" alt="Compartiment moteur d'une Mercedes Classe A (vue d'ensemble)" onclick="this.requestFullscreen?.()">
-          <figcaption>Vue du compartiment moteur d'une Classe A — le M266 est incliné vers le pare-brise (photo : Wikimedia Commons, CC BY-SA 4.0)</figcaption>
-        </figure>
-        <figure>
-          <img src="images/w168-a140-engine.jpg" alt="Moteur M166 d'une Classe A W168, prédécesseur du M266" onclick="this.requestFullscreen?.()">
-          <figcaption>Le prédécesseur M166 (W168) — même philosophie du moteur compact incliné (photo : Wikimedia Commons, CC BY-SA 3.0)</figcaption>
-        </figure>
-      </div>
-      <div class="note note-warn">🚩 <strong>Points fragiles connus de la famille :</strong> bruit de chaîne au démarrage à froid (tendeur/guide épuisés) ; sensibilité à la surchauffe → joint de culasse ; purge du circuit de refroidissement délicate (blocage de poche d'air).<br>Dans tous les cas : vérifier la chaîne, le tendeur et l'état du refroidissement à chaque intervention.</div>
-    </section>
-
-    <!-- ==================== SÉCURITÉ ==================== -->
-    <section id="securite" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">🛡️</span>
-        <h2>Sécurité avant tout</h2>
-      </div>
-      <div class="grid-list">
-        <div class="item"><b>💨 Ventilé</b><p>Gare les vapeurs d'essence et d'huile chaude.</p></div>
-        <div class="item"><b>🔋 Batterie</b><p>Borne négative (−) débranchée <em>en premier</em>, rebranchée en dernier.</p></div>
-        <div class="item"><b>🧤 Protection</b><p>Gants nitrile + lunettes pour les joints corrosifs du liquide de refroidissement.</p></div>
-        <div class="item"><b>🛢️ Vidange</b><p>Vide huile et liquide de refroidissement avant tout démontage sérieux.</p></div>
-        <div class="item"><b>🪝 Levage</b><p>Jamais sous une voiture tenue par un cric seul. Utilise des chandelles dimensionnées.</p></div>
-        <div class="item"><b>📸 Paparazzi</b><p>Photo chaque connecteur avant débranche. On oublie ses clips très vite.</p></div>
-      </div>
-    </section>
-
-    <!-- ==================== OUTILS ==================== -->
-    <section id="outils" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">🧰</span>
-        <h2>Outils Spécifiques</h2>
-        <p class="model-line">L'outillage de base + l'outillage propre au M266</p>
-      </div>
-      <div class="two-col">
-        <ul class="check">
-          <li>Cliquet + douilles 6 &amp; 12 pans (8 à 24 mm)</li>
-          <li>Clé dynamométrique : 1 petite (2-25 N·m) + 1 grande (20-200 N·m)</li>
-          <li>Clés à œil, Torx T30/T45, carrés 12 pans</li>
-          <li>Compresseur de soupapes + baguettes de retenue</li>
-          <li>Outil de calage chaîne (pions / calage de distribution)</li>
-        </ul>
-        <ul class="check">
-          <li>Extracteur, arrache-moyeu, palan moteur (forceps pour l'extraction)</li>
-          <li>Cric + chandelles, bac de vidange, pompe d'évacuation</li>
-          <li>Nettoyant frein, brosse, chiffons non pelucheux</li>
-          <li>Joint de culasse neuf + <em>vis neuves</em> (allongement)</li>
-          <li>Sachets zippés + marqueur pour étiqueter</li>
-        </ul>
-      </div>
-      <div class="note">🔧 <strong>Spécificité M266 :</strong> à cause de la pose à 59°, certains outils « par le haut » ne passent pas. Prépare un accès par-dessous (planche à coulisse) et garde un <strong>pont ou un palan</strong> sous la main si tu sors le groupe.</div>
-    </section>
-
-    <!-- ==================== DÉMONTAGE ==================== -->
-    <section id="demontage" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">🔩</span>
-        <div>
-          <h2>Démontage complet</h2>
-          <p class="model-line">Du périmètre moteur au cœur de la pièce — en 7 étapes, avec toutes les mises en garde M266</p>
-        </div>
-      </div>
-
-      <div class="timeline">
-        <div class="step">
-          <div class="step-num">1</div>
-          <div class="step-body">
-            <h3>Préparation générale</h3>
-            <p>Voiture sur chandelles, batterie débranchée, capot ouvert. Vidange <strong>huile</strong> (moteur chaud mais pas brûlant) et <strong>liquide de refroidissement</strong> Mercedes (rouge/rose, corrosif). Retire la boîte à air et le conduit d'admission.</p>
-            <p class="step-tip">💡 Sur le W169, le moteur est coincé sous le plancher : commence doucement par le haut (boîte à air, admission, faisceau) avant de passer sous la voiture.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">2</div>
-          <div class="step-body">
-            <h3>Périphériques &amp; faisceau</h3>
-            <p>Retire : alternateur (en bas à l'arrière — accès délicat), pompe de direction, compresseur de clim (en bas, côté boîte), démarreur (profondément logé), boîte à air et réservoir d'expansion. Débranche proprement tous les connecteurs du faisceau moteur (plastique fragile, clips de verrouillage).</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">3</div>
-          <div class="step-body">
-            <h3>Distribution : chaîne</h3>
-            <p>Positionne le moteur au PMH. Désolidarise l'arbre à cames du pignon avec la cale de blocage, retire le <strong>tendeur hydraulique</strong> (ne pas réutiliser au montage sans inspection), les guides, puis la chaîne et les pignons. Mémorise absolument la position des repères (peints à l'usine) : croquis + photo.</p>
-            <p class="step-note">⚠️ Le M266 a une chaîne de distribution : en cas de montage raté = soupapes pliées. Prends une photo en gros plan des repères avant toute rotation.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">4</div>
-          <div class="step-body">
-            <h3>Culasse (le moment critique)</h3>
-            <p>Dépose le collecteur d'admission et le cache du haut moteur. Desserre les vis de culasse <strong>en spirale, du centre vers l'extérieur</strong>, en 3 passes progressives (desserrage léger → moyen → libre). Soulève la culasse <strong>verticalement, sans faire levier latéral</strong>. Jette le joint (ne se réutilise <strong>jamais</strong>).</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">5</div>
-          <div class="step-body">
-            <h3>Soupapes &amp; culbuteurs</h3>
-            <p>Poussoirs hydrauliques (sans jeu à régler) : retirés avec soin et rangés nettés. Retire les ressorts de soupape avec le compresseur, puis chaque soupape. Range-les <strong>dans l'ordre 1→4, toujours alignées</strong> avec leur cylindre et leur position (admission / échappement). Mélanger les soupapes = usure des portées.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">6</div>
-          <div class="step-body">
-            <h3>Pistons &amp; bas moteur</h3>
-            <p>Dépose le carter d'huile (joint neuf plus tard). Marque les chapeaux de bielles (ex : 1A, 1B…), démonte-les, pousse <strong>les pistons par le haut</strong> (les segments du haut se bloquent sinon). Répète pour le vilebrequin : chapeaux de paliers <strong>du centre vers l'extérieur</strong>. Sois délicat avec les portées lubrifiées.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">7</div>
-          <div class="step-body">
-            <h3>Tri, contrôle, atelier</h3>
-            <p>Étiquette partout (sachets + marqueur). Nettoie dans l'ordre, mesure avec soin :<br>
-            ✔ jeu aux segments (jeu à coupe mini 0.2 mm) · ✔ ovalisation cylindre (&lt; 0,1 mm) · ✔ planéité culasse (&lt; 0,05 mm sur 300 mm) · ✔ dureté des ressorts · ✔ canaux d'huile.</p>
-            <p class="step-note">📝 Une feuille d'atelier « mesures / valeurs » écrite au marqueur sur le mur t'évite de perdre la tête en 3 semaines de garage.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== REMONTAGE ==================== -->
-    <section id="remontage" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">🛠️</span>
-        <div>
-          <h2>Remontage complet</h2>
-          <p class="model-line">Le chemin inverse, mais avec des règles dédiées (graissage, vis neuves, repères)</p>
-        </div>
-      </div>
-      <div class="timeline">
-        <div class="step">
-          <div class="step-num">1</div>
-          <div class="step-body">
-            <h3>Préparation des pièces</h3>
-            <p>Gros nettoyage au dégraisseur, soufflage à l'<strong>air comprimé</strong> pour sortir les restes des circuits d'huile. Jeux contrôlés et pièces neuves si nécessaire : segments, cales, joints d'étanchéité…</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">2</div>
-          <div class="step-body">
-            <h3>Vilebrequin &amp; paliers</h3>
-            <p>Lubrifie les coussinets à l'huile moteur (jamais de graisse). Pose le vilebrequin dans les paliers, vis neuves pour les chapeaux, serrage en 3 passes du centre vers l'extérieur (couples au tableau). Vérifie la rotation libre à la main.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">3</div>
-          <div class="step-body">
-            <h3>Pistons &amp; bielles</h3>
-            <p>Segments montés avec soin (jeux d'ouverture décalés à 120° entre eux), piston graissé, <strong>flèche vers l'avant</strong>. Utilise un compresseur de segments et introduis chaque piston par le haut, cylindre par cylindre. Chapeaux de bielles : vis neuves, marques respectées et <strong>pièces non interchangeables</strong>.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">4</div>
-          <div class="step-body">
-            <h3>Culasse &amp; vis « couple + angle »</h3>
-            <p>Joint de culasse <em>neuf</em> parfaitement centré, culasse posée <strong>sans glisser</strong>. <strong>Vis neuves absolues</strong>. Serrage en <strong>3 passes</strong>, selon l'ordre officiel : typiquement pré-serrage progressif puis rotations d'angle. Les valeurs exactes (pré-couple et angles) dépendent de ta version M266.9xx — <strong>seul le WIS Mercedes est fiable ici</strong>.</p>
-            <p class="step-note">N'utilise pas les anciennes vis : la zone de déformation est épuisée → serrage sans précontrainte, joint fuit à chaud.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">5</div>
-          <div class="step-body">
-            <h3>Distribution : le bonheur des repères</h3>
-            <p>Alignés les repères PMH (tracés à l'usine), monte la chaîne sans faire tourner le moteur, tendeur <strong>neuf</strong> compressé en position « déverrouillée », bien fixé. Fais tourner le moteur <strong>2 tours à la main</strong> (barre de manivelle) en contrôlant que les repères restent alignés et que la compression suit : chaque cylindre doit « repousser » pendant les 2 tours.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">6</div>
-          <div class="step-body">
-            <h3>Accessoires &amp; fluides</h3>
-            <p>Admission, échappement, alternateur (par le dessous, patience !), pompe de direction, compresseur de clim. Huile <strong>5W-30 / 5W-40</strong> + filtre. Liquide de refroidissement Mercedes-Benz (mauve / bleu) et <strong>purge correcte</strong> : ne lésine pas, une poche d'air = surchauffe fatale du M266.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-num">7</div>
-          <div class="step-body">
-            <h3>Premier démarrage</h3>
-            <p>Vérifie les niveaux, connecte la batterie, fais tourner 2 tours à la main avant le démarrage (étanchéité, compression). Démarre, contrôle voyants et fuites à chaud, refais les niveaux. <strong>Rodage :</strong> pas de pleine charge au-dessus de 3000 tr/min sur les 1000 premiers km — les segments du M266 adorent un rodage patient.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== COUPLES ==================== -->
-    <section id="couples" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">🔒</span>
-        <div>
-          <h2>Couples de serrage M266</h2>
-          <p class="model-line">Valeurs indicatives compilées — l'unique référence finale reste le WIS Mercedes</p>
-        </div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Élément</th><th>Couple</th><th>Mise en garde</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Vis de culasse</td><td>→ + angle (2-3 passes)</td><td>Vis neuves uniquement</td></tr>
-            <tr><td>Chapeaux de paliers</td><td>≈ 30 N·m</td><td>Vis neuves · centre → extérieur</td></tr>
-            <tr><td>Chapeaux de bielles</td><td>≈ 20 N·m + 90°</td><td>Vis neuves · repères respectés</td></tr>
-            <tr><td>Cache de soupapes</td><td>10 N·m</td><td>Vis neuves</td></tr>
-            <tr><td>Bouchon de vidange</td><td>25-35 N·m</td><td>Rondelle neuve</td></tr>
-            <tr><td>Bougies</td><td>20-25 N·m</td><td>À froid, pas de graisse</td></tr>
-            <tr><td>Galet tendeur</td><td>45 N·m</td><td>Tendeur neuf de préférence</td></tr>
-            <tr><td>Poulie de vilebrequin</td><td>150 N·m</td><td>Vis neuve + blocage (accès dessous)</td></tr>
-            <tr><td>Support moteur</td><td>≈ 45 N·m</td><td>Resserrage en appui carrosserie</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="note note-warn">⚠️ Les vis à « couple + angle » (culasse, bielle) ne se réutilisent <strong>jamais</strong> au remontage. La méthode exacte change selon la version (M266.9xx) : exige-toi le WIS Mercedes ou une base de données MB avant de toucher à la clé dynamométrique.</div>
-    </section>
-
-    <!-- ==================== WIS ==================== -->
-    <section id="wis" class="card reveal">
-      <div class="card-head">
-        <span class="step-icon">📖</span>
-        <div>
-          <h2>Documents officiels Mercedes (WIS)</h2>
-          <p class="model-line">Procédures officielles Mercedes-Benz, reproduites en ligne — crédits en bas de page</p>
-        </div>
-      </div>
-      <div class="note note-warn">🔒 <strong>Propriété intellectuelle :</strong> les documents ci-dessous sont des extraits du système officiel <strong>WIS Mercedes-Benz</strong> (© DaimlerChrysler AG / Mercedes-Benz AG). Ils ne nous appartiennent pas et sont fournis ici <strong>à titre documentaire</strong>, pour usage personnel. Les PDF d'origine restent liés ci-dessous.</div>
-
-      <div class="wis-doc">
-        <h3>AR20.10 P 2460AK — Dépose / pose du thermostat de refroidissement</h3>
-        <p class="wis-meta">Référence WIS · moteurs 266.920 / 940 / 960 dans les modèles 169.0/3 · édition G/02/05</p>
-        <ol class="wis-steps">
-          <li>Mettre le moteur à l'arrêt et laisser refroidir sous 90 °C. N'ouvrir le circuit qu'une fois la pression relâchée (gants + protection).</li>
-          <li>Vidanger le liquide de refroidissement (AR20.00 P 1142AK).</li>
-          <li>Déposer le boîtier de filtre à air (AR09.10 P 1050AK).</li>
-          <li>Retirer le collier de maintien et déposer le capteur de température de liquide de refroidissement B11/4 ; remplacer son joint torique au remontage.</li>
-          <li>Déconnecter durites : durite 3 côté échangeur thermique, et durite 4 côté radiateur, au niveau du thermostat.</li>
-          <li>Déposer les trois vis de fixation (couple officiel : <strong>9 N·m</strong> sur culasse).</li>
-          <li>Déposer le thermostat de la culasse : nettoyer les surfaces d'étanchéité et <strong>remplacer le joint caoutchouché</strong>.</li>
-          <li>Remonter dans l'ordre inverse.</li>
-        </ol>
-      </div>
-
-      <div class="grid-list">
-        <div class="item"><b>📄 Thermostat M266</b><p><a href="https://en.mercedesclub.cz/manual_download.php?id=1661" target="_blank">Télécharger le PDF WIS original (199 kB) — MercedesClub CZ</a></p></div>
-        <div class="item"><b>📄 Thermostat M266.980 (W245/W169)</b><p><a href="https://en.mercedesclub.cz/manuals.php?ddlb_category=2&ddlb_model=162" target="_blank">PDF WIS (786 kB, bilingue) — liste des manuels moteur W169</a></p></div>
-        <div class="item"><b>📑 Système de carburant W169</b><p><a href="https://en.mercedesclub.cz/manual_download.php?id=2575" target="_blank">WIS fuel system — filtre, pompe, réservoir (985 kB)</a></p></div>
-        <div class="item"><b>🛠️ Levée/dépose moteur (forum)</b><p><a href="https://www.benzworld.org/threads/w169-oil-pressure-sensor-location-a170.2959770/" target="_blank">PDF WIS : raise / lower engine, front axle carrier, supports (Benworld, gratuit)</a></p></div>
-        <div class="item"><b>🕯️ Bougies de préchauffage M266</b><p><a href="https://en.mercedesclub.cz/manual_download.php?id=1413" target="_blank">Remove/install glow plugs W169 (PDF)</a></p></div>
-        <div class="item"><b>💧 Purge/vidange réservoir</b><p><a href="https://en.mercedesclub.cz/manual_download.php?id=3979" target="_blank">WIS draining &amp; filling fuel tank (PDF)</a></p></div>
-      </div>
-
-      <div class="note">📌 Ces sources hébergent librement les scans WIS. Téléchargement gratuit, avec compte gratuit parfois requis. L'utilisation relève de la documentation technique : il est illégal de revendre ces scans.</div>
-    </section>
-
-    <!-- ==================== SOURCES ==================== -->
-    <section id="sources" class="card reveal">
+    <!-- ==================== LEÇONS ==================== -->
+    <section id="lecons" class="card reveal">
       <div class="card-head">
         <span class="step-icon">📚</span>
         <div>
-          <h2>Sources &amp; crédits</h2>
-          <p class="model-line">Donner les bons crédits, c'est aussi de la mécanique</p>
+          <h2>Expliqué comme à un enfant de 6 ans</h2>
+          <p class="model-line">Des leçons courtes, des images dans la tête, zéro blabla. Choisis ta matière, clique sur un chapitre, et le Professeur Hibou te l'explique.</p>
         </div>
       </div>
-      <ul>
-        <li><a href="https://en.wikipedia.org/wiki/Mercedes-Benz_M266_engine" target="_blank">Mercedes-Benz M266 engine — Wikipédia</a></li>
-        <li><a href="https://en.mercedesclub.cz/engines_family.php?id=28" target="_blank">M266 engines family — Mercedes Club CZ</a></li>
-        <li><a href="https://www.enginetechspecs.com/mercedes_m266_technical_data.html" target="_blank">Technical data M266 — Engine Tech Specs</a></li>
-        <li><a href="https://sportlichleicht.com/engines/m266" target="_blank">M266 — Sportlich-Leicht</a></li>
-        <li><a href="https://commons.wikimedia.org/wiki/Category:Mercedes-Benz_M166/M266_engine" target="_blank">Photos — Wikimedia Commons (CC BY-SA)</a></li>
-      </ul>
-      <div class="credit-box">
-        <h3>Crédits &amp; propriété</h3>
-        <p>🚗 <strong>Marque et véhicules :</strong> Mercedes-Benz, Classe A W169, moteur M266 sont des marques et produits de <strong>Mercedes-Benz Group AG</strong>. Les schémas et procédures <strong>WIS</strong> proviennent du système officiel <strong>Mercedes-Benz WIS — © DaimlerChrysler AG / Mercedes-Benz AG</strong>, 2004–2017.</p>
-        <p>📷 <strong>Photographies :</strong> Wikimedia Commons, sous licences CC BY-SA 3.0 / 4.0 (voir fichiers sources liés ci-dessus).</p>
-        <p>⚙️ Données techniques compilées à partir des sources liées.</p>
-        <p class="big-credit">⚠️ <strong>CE SITE N'EST NI AFFILIÉ NI APPROUVÉ PAR MERCEDES-BENZ.</strong> Il s'agit d'un guide personnel à but éducatif. Les documents officiels restent la propriété de Mercedes-Benz Group AG — ils ne sont reproduits ici que pour consultation gratuite, avec mention de leurs auteurs.</p>
+      <div class="subject-filter no-print" id="subjectFilter">
+        <button class="subj-btn active" data-filter="all">🌈 Tous</button>
+        <button class="subj-btn" data-filter="maths">🔢 Maths</button>
+        <button class="subj-btn" data-filter="sciences">🔬 Sciences</button>
+        <button class="subj-btn" data-filter="histoire">📜 Histoire</button>
+        <button class="subj-btn" data-filter="francais">✍️ Français</button>
+      </div>
+      <div class="lesson-grid" id="lessonsGrid"></div>
+    </section>
+
+    <!-- ==================== CRÉATION DE FICHE ==================== -->
+    <section id="creation" class="card reveal">
+      <div class="card-head">
+        <span class="step-icon">✨</span>
+        <div>
+          <h2>Crée ta fiche de révision</h2>
+          <p class="model-line">Colle tes notes de cours ou importe un fichier (.txt ou .md) : l'IA en sort une fiche avec mots-clés, définitions, formule et mini-quiz. Tout reste sur ton ordi. 🔒</p>
+        </div>
+      </div>
+      <div class="create-layout">
+        <div class="no-print">
+          <input id="matiereInput" class="text-input" placeholder="Matière / chapitre (optionnel)" maxlength="60">
+          <textarea id="notesText" class="notes-area" placeholder="Colle ici ton cours… (phrases importantes, formules, dates, définitions)"></textarea>
+          <div class="create-actions">
+            <label class="btn btn-file" for="notesFile">📂 Importer un fichier (.txt / .md)</label>
+            <input type="file" id="notesFile" accept=".txt,.md,text/plain,text/markdown" hidden>
+            <button class="btn btn-primary" id="btnGenerate" type="button">🌟 Générer ma fiche</button>
+          </div>
+          <button class="link-sample" id="btnSample" type="button">🎁 Je n'ai pas de cours : tester avec un exemple</button>
+        </div>
+        <div id="createPreview" class="create-preview">
+          <p>Ta fiche apparaîtra ici, puis dans l'onglet « Mes fiches ».</p>
+        </div>
       </div>
     </section>
 
-    <footer class="card final-card">
-      <h2>⚠️ Avis important</h2>
-      <p>Guide indépendant non officiel — pas un substitut au <strong>WIS Mercedes-Benz</strong>. Les textes WIS reproduits restent © Mercedes-Benz Group AG, utilisés ici à titre documentaire gratuit avec leurs crédits. Toujours vérifier les procédures et couples dans le système officiel de ton modèle exact.</p>
-    </footer>
+    <!-- ==================== MES FICHES ==================== -->
+    <section id="fiches" class="card reveal">
+      <div class="card-head">
+        <span class="step-icon">🗂️</span>
+        <div>
+          <h2>Mes fiches de révision <span id="ficheCount" class="count-badge">0</span></h2>
+          <p class="model-line">Gardées dans ton navigateur — révise, imprime ou exporte quand tu veux.</p>
+        </div>
+      </div>
+      <div class="fiches-grid" id="fichesGrid"></div>
+    </section>
+
   </main>
 
   <footer>
-    <p>Guide Moteur M266 · Classe A W169 · document informatif personnel — pas un substitut au WIS Mercedes-Benz.</p>
+    <p>Réviso — apprendre, c'est rigoler. ⚡ 100 % hors ligne : le Professeur Hibou est une IA locale reliée à une bibliothèque de leçons ; aucune de tes notes ne quitte ton navigateur.</p>
   </footer>
 
+  <div class="toast" id="toast" hidden></div>
   <script src="script.js"></script>
 </body>
 </html>
